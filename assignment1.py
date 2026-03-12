@@ -2,7 +2,7 @@
 CP1404 Assignment 1 - Travel Tracker
 Name: Shrayes Mudvari
 Date: 2026/03/09
-GitHub Repository: https://github.com/shrayes-m
+GitHub Repository: https://github.com/shrayes-m/Assignment1
 """
 
 import random
